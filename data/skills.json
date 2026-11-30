@@ -1996,8 +1996,8 @@
       "General"
     ],
     "category": "内容创作",
-    "url": "https://github.com/xiaoxuux/redya-skills/tree/73a1529fd3cb9303195b7370d492dbf57a6b7604/skill/redya-xiaohongshu",
-    "description": "按主题、商品图或参考笔记批量生成图文和 Live 实况图，可通过插件发布；生成需自备红鸦 API Key 和积分。",
+    "url": "https://github.com/rnthking/redya-skills/tree/fff96048b478da60e7c2e7c68b8b6f4978935021/skill/redya-xiaohongshu",
+    "description": "按主题、商品图或参考笔记批量生成图文和 Live 实况图，支持手机扫码发布和 iPhone 实况图保存；生成需自备红鸦 API Key 和积分。",
     "is_free": false,
     "tags": [
       "小红书",
