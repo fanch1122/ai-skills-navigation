@@ -170,6 +170,7 @@ git push origin main
 | `skill-081` | [muratcankoylan Agent-Skills-for-Context-Engineering](https://github.com/muratcankoylan/Agent-Skills-for-Context-Engineering) | 通用 | ✅ | 面向上下文工程、多智能体架构与生产级 Agent 系统的技能集合。 |
 | `skill-082` | [nidhinjs/prompt-master](https://github.com/nidhinjs/prompt-master) | Claude | ✅ | Claude skill：为任意 AI 工具写出准确提示词，零 token 浪费，保留完整上下文与记忆。 |
 | `skill-083` | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | Claude、Codex | ✅ | 给 AI「好品味」的技能：阻止 AI 生成无聊、套路化的泛泛内容。 |
+| `skill-118` | [问问镇涛](https://github.com/zhengzhentao86/wenwen-zhentao) | Codex、通用 | ❌ | 商品视频提示词、分镜与实操答疑，原创内容仅限非商业使用，商业用途需另获授权。 |
 
 ### 教育与学习
 
@@ -233,6 +234,8 @@ git push origin main
 | --- | --- | --- | --- | --- |
 | `skill-079` | [Vincentwei1021 video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | Claude、Codex | ✅ | 用 Remotion 制作电影感产品视频：152 张镜头卡、209 个动效预览与生产级模板。 |
 | `skill-080` | [calesthio/OpenMontage](https://github.com/calesthio/OpenMontage) | Claude、Codex | ✅ | 开源 agentic 视频制作系统：12 条制片管线、100+ 工具、700+ agent skill 与制作知识文件。 |
+| `skill-116` | [短视频诊断 S5](https://github.com/zhengzhentao86/doubao-video-diagnosis) | Codex、通用 | ✅ | 按时间点拆解一条带货视频的开头、节奏与卖点，生成 HTML 诊断报告。需音画理解工具与 FFmpeg。 |
+| `skill-117` | [多视频对比复盘 S6](https://github.com/zhengzhentao86/doubao-video-comparison) | Codex、通用 | ✅ | 对照多组短视频，找出镜头差异、反例与可复拍模板。自备素材需 FFmpeg，平台数据另需授权。 |
 
 ### 记忆与知识管理
 
