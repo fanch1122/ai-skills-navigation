@@ -1988,5 +1988,59 @@
       "市场"
     ],
     "date_added": "2026-09-03"
+  },
+  {
+    "id": "skill-116",
+    "name": "短视频诊断 S5",
+    "platform": [
+      "Codex",
+      "General"
+    ],
+    "category": "视频创作",
+    "url": "https://github.com/zhengzhentao86/doubao-video-diagnosis",
+    "description": "按时间点拆解一条带货视频的开头、节奏与卖点，生成 HTML 诊断报告。需音画理解工具与 FFmpeg。",
+    "is_free": true,
+    "tags": [
+      "抖音",
+      "短视频诊断",
+      "拉片"
+    ],
+    "date_added": "2026-12-10"
+  },
+  {
+    "id": "skill-117",
+    "name": "多视频对比复盘 S6",
+    "platform": [
+      "Codex",
+      "General"
+    ],
+    "category": "视频创作",
+    "url": "https://github.com/zhengzhentao86/doubao-video-comparison",
+    "description": "对照多组短视频，找出镜头差异、反例与可复拍模板。自备素材需 FFmpeg，平台数据另需授权。",
+    "is_free": true,
+    "tags": [
+      "素材复盘",
+      "视频对比",
+      "电商"
+    ],
+    "date_added": "2026-12-10"
+  },
+  {
+    "id": "skill-118",
+    "name": "问问镇涛",
+    "platform": [
+      "Codex",
+      "General"
+    ],
+    "category": "提示词工程",
+    "url": "https://github.com/zhengzhentao86/wenwen-zhentao",
+    "description": "商品视频提示词、分镜与实操答疑，原创内容仅限非商业使用，商业用途需另获授权。",
+    "is_free": false,
+    "tags": [
+      "电商",
+      "提示词",
+      "故事板"
+    ],
+    "date_added": "2026-12-10"
   }
 ]
