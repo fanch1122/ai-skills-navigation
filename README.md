@@ -162,6 +162,7 @@ git push origin main
 | `skill-098` | [SharpAI/DeepCamera](https://github.com/SharpAI/DeepCamera) | Claude、DeepSeek、通用 | ✅ | 开源 AI 摄像头技能平台：本地 VLM 视频分析（Qwen、DeepSeek 等），可插拔 AI skills，agentic 安防摄像头。 |
 | `skill-099` | [iOfficeAI/OfficeCLI](https://github.com/iOfficeAI/OfficeCLI) | Claude、Codex | ✅ | 为 AI Agent 打造的 Office 套件：读取、编辑、自动化 Word、Excel、PowerPoint，单二进制、无需装 Office。 |
 | `skill-100` | [refly-ai/refly](https://github.com/refly-ai/refly) | Claude、Codex | ✅ | 开源 agent skills 构建器：vibe 工作流定义 skills，运行在 Claude Code、Cursor、Codex 等，可发 Bot。 |
+| `skill-119` | [Mary4Beauty](https://github.com/Mary4Beauty/mary4beauty-skills) | Codex | ✅ | 通过德国费尔巴赫 Mary4Beauty 工作室的公开网页查询护理项目、价格、初次到访和预约链接；需要联网，预约由客户自行完成。 |
 
 ### 提示词工程
 
