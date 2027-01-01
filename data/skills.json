@@ -1988,5 +1988,41 @@
       "市场"
     ],
     "date_added": "2026-09-03"
+  },
+  {
+    "id": "skill-116",
+    "name": "FormPine",
+    "platform": [
+      "Claude",
+      "Codex"
+    ],
+    "category": "自动化",
+    "url": "https://github.com/qiayanai/formpine",
+    "description": "从报名需求生成表单草稿，确认发布后生成二维码和嵌入代码，可查看汇总统计。",
+    "is_free": false,
+    "tags": [
+      "报名表",
+      "问卷",
+      "二维码"
+    ],
+    "date_added": "2027-01-01"
+  },
+  {
+    "id": "skill-117",
+    "name": "ChatPine",
+    "platform": [
+      "Claude",
+      "Codex"
+    ],
+    "category": "自动化",
+    "url": "https://github.com/qiayanai/chatpine",
+    "description": "用已审核的问答建立客服知识库，测试回答并检查网站客服挂件安装情况。",
+    "is_free": false,
+    "tags": [
+      "智能客服",
+      "知识库",
+      "在线客服"
+    ],
+    "date_added": "2027-01-01"
   }
 ]

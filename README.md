@@ -226,6 +226,8 @@ git push origin main
 | `skill-066` | [dongshuyan/compass-skills](https://github.com/dongshuyan/compass-skills) | Claude、Codex | ✅ | 司南：个性化 AI 任务总控 Skills 系统，本地优先的个人对齐 OS。 |
 | `skill-067` | [sawyerhood/dev-browser](https://github.com/SawyerHood/dev-browser) | Claude | ✅ | Claude Skill：让你的 Agent 能用网页浏览器（基于 Playwright）。 |
 | `skill-068` | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | Codex、Claude | ✅ | 为 AI Agent 打造的最快浏览器自动化：共享你的登录态给 Codex/Claude Code，零成本零配置。 |
+| `skill-116` | [FormPine](https://github.com/qiayanai/formpine) | Claude、Codex | ❌ | 从报名需求生成表单草稿，确认发布后生成二维码和嵌入代码，可查看汇总统计。 |
+| `skill-117` | [ChatPine](https://github.com/qiayanai/chatpine) | Claude、Codex | ❌ | 用已审核的问答建立客服知识库，测试回答并检查网站客服挂件安装情况。 |
 
 ### 视频创作
 
